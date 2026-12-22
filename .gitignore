@@ -1,0 +1,17 @@
+# Obsidian'ın kişisel pencere/çalışma durumu
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+
+# Editör ve işletim sistemi dosyaları
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python geliştirme ortamı ve geçici dosyalar
+__pycache__/
+*.pyc
+.env
+.venv/

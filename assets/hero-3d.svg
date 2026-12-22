@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="AI Mühendisliği Ansiklopedisi">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B1A"/>
+      <stop offset="52%" stop-color="#0F1733"/>
+      <stop offset="100%" stop-color="#17113A"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="80%" cy="44%" r="42%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="12%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#7C3AED"/>
+      <stop offset="70%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect width="1200" height="340" rx="22"/>
+    </clipPath>
+    <clipPath id="gridClip">
+      <rect x="520" y="178" width="680" height="162"/>
+    </clipPath>
+    
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#glowA)"/>
+    <rect width="1200" height="340" fill="url(#glowB)"/>
+
+    <!-- Perspective 3D floor grid -->
+    <g clip-path="url(#gridClip)">
+      <line x1="520" y1="178" x2="1240" y2="178" stroke="#22D3EE" stroke-opacity="0.04" stroke-width="1"/>
+    <line x1="520" y1="190" x2="1240" y2="190" stroke="#22D3EE" stroke-opacity="0.05" stroke-width="1"/>
+    <line x1="520" y1="210" x2="1240" y2="210" stroke="#22D3EE" stroke-opacity="0.06" stroke-width="1"/>
+    <line x1="520" y1="237" x2="1240" y2="237" stroke="#22D3EE" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="520" y1="267" x2="1240" y2="267" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="520" y1="302" x2="1240" y2="302" stroke="#22D3EE" stroke-opacity="0.12" stroke-width="1"/>
+    <line x1="520" y1="340" x2="1240" y2="340" stroke="#22D3EE" stroke-opacity="0.14" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="520.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="580.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="640.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="700.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="760.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="820.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="880.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="940.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1000.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1060.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1120.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1180.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    <line x1="880.0" y1="40.3" x2="1240.0" y2="340" stroke="#22D3EE" stroke-opacity="0.09" stroke-width="1"/>
+    </g>
+
+    <!-- Subtle top shimmer line -->
+    <rect x="0" y="0" width="1200" height="2.5" fill="url(#accentLine)"/>
+    <rect x="-260" y="0" width="260" height="3" fill="url(#accentLine)">
+      <animate attributeName="x" values="-260;1200" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- Left subtle corner nodes -->
+    <circle cx="34" cy="34" r="2.2" fill="#22D3EE" opacity="0.55"/>
+    <circle cx="48" cy="34" r="2.2" fill="#7C3AED" opacity="0.45"/>
+    <circle cx="62" cy="34" r="2.2" fill="#A78BFA" opacity="0.35"/>
+
+    <!-- Bespoke 3D Isometric Artwork -->
+    <g><animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0" dur="6s" repeatCount="indefinite"/>
+      <polygon points="812.0,232.0 930.0,280.0 930.0,296.0 812.0,248.0" fill="#1E1B4B" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1"/>
+      <polygon points="930.0,280.0 1048.0,232.0 1048.0,248.0 930.0,296.0" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1"/>
+      <polygon points="930.0,184.0 1048.0,232.0 930.0,280.0 812.0,232.0" fill="#2E1065" stroke="#8B5CF6" stroke-opacity="0.51" stroke-width="1.1"/>
+    <text x="900" y="236" fill="#C4B5FD" font-size="10.5" font-weight="700" font-family="ui-monospace,Consolas,monospace">EMBEDDING</text></g><g><animateTransform attributeName="transform" type="translate" values="0,0;0,-9;0,0" dur="5.2s" repeatCount="indefinite"/>
+      <polygon points="818.0,184.0 930.0,230.0 930.0,246.0 818.0,200.0" fill="#172554" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <polygon points="930.0,230.0 1042.0,184.0 1042.0,200.0 930.0,246.0" fill="#0C1A3B" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1"/>
+      <polygon points="930.0,138.0 1042.0,184.0 930.0,230.0 818.0,184.0" fill="#1E3A8A" stroke="#38BDF8" stroke-opacity="0.58" stroke-width="1.1"/>
+    <text x="898" y="188" fill="#7DD3FC" font-size="10.5" font-weight="700" font-family="ui-monospace,Consolas,monospace">ATTENTION</text></g><g><animateTransform attributeName="transform" type="translate" values="0,0;0,-12;0,0" dur="4.6s" repeatCount="indefinite"/>
+      <polygon points="828.0,136.0 930.0,178.0 930.0,194.0 828.0,152.0" fill="#0E7490" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1"/>
+      <polygon points="930.0,178.0 1032.0,136.0 1032.0,152.0 930.0,194.0" fill="#083344" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1"/>
+      <polygon points="930.0,94.0 1032.0,136.0 930.0,178.0 828.0,136.0" fill="#155E75" stroke="#22D3EE" stroke-opacity="0.71" stroke-width="1.1"/>
+    <text x="900" y="140" fill="#A5F3FC" font-size="10.5" font-weight="700" font-family="ui-monospace,Consolas,monospace">REASONING</text></g><g><animateTransform attributeName="transform" type="translate" values="0,0;0,-15;0,0" dur="4s" repeatCount="indefinite"/>
+      <polygon points="868.0,88.0 930.0,114.0 930.0,136.0 868.0,110.0" fill="#5B21B6" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1"/>
+      <polygon points="930.0,114.0 992.0,88.0 992.0,110.0 930.0,136.0" fill="#3B0764" stroke="#22D3EE" stroke-opacity="0.72" stroke-width="1"/>
+      <polygon points="930.0,62.0 992.0,88.0 930.0,114.0 868.0,88.0" fill="#7C3AED" stroke="#22D3EE" stroke-opacity="0.88" stroke-width="1.1"/>
+    <circle cx="930" cy="88" r="8" fill="#22D3EE" filter="url(#softGlow)"><animate attributeName="r" values="7;10;7" dur="2.2s" repeatCount="indefinite"/></circle></g>
+    <g filter="url(#softGlow)" stroke-linecap="round">
+      <line x1="870" y1="220" x2="870" y2="108" stroke="#22D3EE" stroke-width="1.6" stroke-dasharray="6 8" stroke-opacity="0.75">
+        <animate attributeName="stroke-dashoffset" values="28;0" dur="1.8s" repeatCount="indefinite"/>
+      </line>
+      <line x1="990" y1="220" x2="990" y2="108" stroke="#A78BFA" stroke-width="1.6" stroke-dasharray="6 8" stroke-opacity="0.75">
+        <animate attributeName="stroke-dashoffset" values="0;28" dur="2.1s" repeatCount="indefinite"/>
+      </line>
+      <ellipse cx="930" cy="156" rx="164" ry="52" fill="none" stroke="#22D3EE" stroke-opacity="0.22" stroke-width="1.2" transform="rotate(-12 930 156)"/>
+      <circle cx="0" cy="0" r="4.5" fill="#22D3EE">
+        <animateMotion dur="5.8s" repeatCount="indefinite" path="M766,156 A164,52 -12 1,1 1094,156 A164,52 -12 1,1 766,156"/>
+      </circle>
+      <circle cx="0" cy="0" r="3.6" fill="#C084FC">
+        <animateMotion dur="4.2s" repeatCount="indefinite" path="M1094,156 A164,52 -12 1,0 766,156 A164,52 -12 1,0 1094,156"/>
+      </circle>
+    </g>
+    <g font-family="ui-monospace,Consolas,monospace" font-size="11" fill="#67E8F9" opacity="0.55">
+      <text x="752" y="76">Q·Kᵀ/√dₖ</text>
+      <text x="1052" y="268">MCP • A2A</text>
+      <text x="760" y="280">RAG • Eval</text>
+    </g>
+    
+
+    <!-- Left Typography Block -->
+    <g transform="translate(58, 62)">
+      <rect width="318.8" height="28" rx="14" fill="#7C3AED" fill-opacity="0.18" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="16" y="18.5" fill="#22D3EE" font-size="11.5" font-weight="700" letter-spacing="1.2" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">OBSIDIAN BİLGİ GRAFI  •  1943 → 2026</text>
+    </g>
+
+    <text x="58" y="148" fill="url(#titleGrad)" font-size="43" font-weight="800" letter-spacing="-0.8" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">AI Mühendisliği Ansiklopedisi</text>
+    <text x="58" y="190" fill="#CBD5E1" font-size="18.5" font-weight="500" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Turing'den Reasoning ve Ajan Sistemlerine Eksiksiz Külliyat</text>
+    <text x="58" y="218" fill="#94A3B8" font-size="14.5" font-weight="400" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Matematik · Derin Öğrenme · LLM · İleri RAG · OWASP 2025 · LLMOps</text>
+
+    <g transform="translate(58.0, 256)"><rect width="124.0" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/><circle cx="16" cy="16" r="3.6" fill="#22D3EE"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle><text x="28" y="20.5" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">98 Modül</text></g>
+  <g transform="translate(194.0, 256)"><rect width="155.6" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/><circle cx="16" cy="16" r="3.6" fill="#22D3EE"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle><text x="28" y="20.5" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">67/67 Python AST</text></g>
+  <g transform="translate(361.6, 256)"><rect width="124.0" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/><circle cx="16" cy="16" r="3.6" fill="#22D3EE"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle><text x="28" y="20.5" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">92 Terim</text></g>
+  <g transform="translate(497.6, 256)"><rect width="170.8" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.06" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1"/><circle cx="16" cy="16" r="3.6" fill="#22D3EE"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle><text x="28" y="20.5" fill="#E2E8F0" font-size="12.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">MIT + CC BY-SA 4.0</text></g>
+
+    <!-- Inner glass border -->
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="21.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
+  </g>
+</svg>

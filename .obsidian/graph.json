@@ -1,0 +1,86 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "path:00_SISTEM",
+      "color": {
+        "a": 1,
+        "rgb": 9868950
+      }
+    },
+    {
+      "query": "path:01_TARIH_VE_EVRIM",
+      "color": {
+        "a": 1,
+        "rgb": 14193760
+      }
+    },
+    {
+      "query": "path:02_MATEMATIK_VE_KLASIK_AI",
+      "color": {
+        "a": 1,
+        "rgb": 5814783
+      }
+    },
+    {
+      "query": "path:03_DERIN_OGRENME_VE_MIMARILER",
+      "color": {
+        "a": 1,
+        "rgb": 10724351
+      }
+    },
+    {
+      "query": "path:04_MODERN_LLM_VE_INFERENCE",
+      "color": {
+        "a": 1,
+        "rgb": 4442573
+      }
+    },
+    {
+      "query": "path:05_MUHENDISLIK_VE_UYGULAMA",
+      "color": {
+        "a": 1,
+        "rgb": 6333530
+      }
+    },
+    {
+      "query": "path:06_GUVENLIK_ETIK_VE_HUKUK",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "path:07_EVAL_MLOPS_VE_URETIM",
+      "color": {
+        "a": 1,
+        "rgb": 15249988
+      }
+    },
+    {
+      "query": "path:08_ARACLAR_VE_LABORATUVAR",
+      "color": {
+        "a": 1,
+        "rgb": 4899023
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": true,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 1,
+  "close": false
+}
