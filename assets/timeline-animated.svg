@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 206" width="100%" role="img" aria-label="1943'ten 2026'ya Yapay Zeka Evrimi">
+  <defs>
+    <linearGradient id="tbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D1F"/>
+      <stop offset="100%" stop-color="#141033"/>
+    </linearGradient>
+    <linearGradient id="track" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <clipPath id="tc"><rect width="1200" height="206" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#tc)">
+    <rect width="1200" height="206" fill="url(#tbg)"/>
+    <text x="42" y="34" fill="#94A3B8" font-size="11.5" font-weight="700" letter-spacing="1.4" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">TARİHSEL ZAMAN ÇİZELGESİ  •  1943 → 2026</text>
+    <line x1="60" y1="120" x2="1140" y2="120" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+    <line x1="60" y1="120" x2="1140" y2="120" stroke="url(#track)" stroke-width="2.5" stroke-dasharray="10 10" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" values="40;0" dur="2.2s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="0" cy="0" r="5" fill="#22D3EE">
+      <animateMotion dur="6.5s" repeatCount="indefinite" path="M60,120 L1140,120"/>
+    </circle>
+    
+        <g>
+          <line x1="95" y1="98" x2="95" y2="120" stroke="#8B5CF6" stroke-opacity="0.55" stroke-width="1.5"/>
+          <circle cx="95" cy="120" r="10" fill="#8B5CF6" fill-opacity="0.18">
+            <animate attributeName="r" values="8;13;8" dur="2.20s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="95" cy="120" r="4.8" fill="#8B5CF6" stroke="#0F172A" stroke-width="1.5"/>
+          <text x="95" y="72" text-anchor="middle" fill="#8B5CF6" font-size="13" font-weight="800" font-family="ui-monospace,Consolas,monospace">1943</text>
+          <text x="95" y="90" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">McCulloch-Pitts</text>
+        </g>
+        <g>
+          <line x1="235" y1="120" x2="235" y2="142" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1.5"/>
+          <circle cx="235" cy="120" r="10" fill="#A78BFA" fill-opacity="0.18">
+            <animate attributeName="r" values="8;13;8" dur="2.65s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="235" cy="120" r="4.8" fill="#A78BFA" stroke="#0F172A" stroke-width="1.5"/>
+          <text x="235" y="156" text-anchor="middle" fill="#A78BFA" font-size="13" font-weight="800" font-family="ui-monospace,Consolas,monospace">1950</text>
+          <text x="235" y="174" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Turing Testi</text>
+        </g>
+        <g>
+          <line x1="375" y1="98" x2="375" y2="120" stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.5"/>
+          <circle cx="375" cy="120" r="10" fill="#60A5FA" fill-opacity="0.18">
+            <animate attributeName="r" values="8;13;8" dur="3.10s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="375" cy="120" r="4.8" fill="#60A5FA" stroke="#0F172A" stroke-width="1.5"/>
+          <text x="375" y="72" text-anchor="middle" fill="#60A5FA" font-size="13" font-weight="800" font-family="ui-monospace,Consolas,monospace">1956</text>
+          <text x="375" y="90" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Dartmouth</text>
+        </g>
+        <g>
+          <line x1="515" y1="120" x2="515" y2="142" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.5"/>
+          <circle cx="515" cy="120" r="10" fill="#38BDF8" fill-opacity="0.18">
+            <animate attributeName="r" values="8;13;8" dur="3.55s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="515" cy="120" r="4.8" fill="#38BDF8" stroke="#0F172A" stroke-width="1.5"/>
+          <text x="515" y="156" text-anchor="middle" fill="#38BDF8" font-size="13" font-weight="800" font-family="ui-monospace,Consolas,monospace">1986</text>
+          <text x="515" y="174" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Backpropagation</text>
+        </g>
+        <g>
+          <line x1="655" y1="98" x2="655" y2="120" stroke="#22D3EE" stroke-opacity="0.55" stroke-width="1.5"/>
+          <circle cx="655" cy="120" r="10" fill="#22D3EE" fill-opacity="0.18">
+            <animate attributeName="r" values="8;13;8" dur="2.20s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="655" cy="120" r="4.8" fill="#22D3EE" stroke="#0F172A" stroke-width="1.5"/>
+          <text x="655" y="72" text-anchor="middle" fill="#22D3EE" font-size="13" font-weight="800" font-family="ui-monospace,Consolas,monospace">2012</text>
+          <text x="655" y="90" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">AlexNet / GPU</text>
+        </g>
+        <g>
+          <line x1="795" y1="120" x2="795" y2="142" stroke="#2DD4BF" stroke-opacity="0.55" stroke-width="1.5"/>
+          <circle cx="795" cy="120" r="10" fill="#2DD4BF" fill-opacity="0.18">
+            <animate attributeName="r" values="8;13;8" dur="2.65s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="795" cy="120" r="4.8" fill="#2DD4BF" stroke="#0F172A" stroke-width="1.5"/>
+          <text x="795" y="156" text-anchor="middle" fill="#2DD4BF" font-size="13" font-weight="800" font-family="ui-monospace,Consolas,monospace">2017</text>
+          <text x="795" y="174" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Transformer</text>
+        </g>
+        <g>
+          <line x1="935" y1="98" x2="935" y2="120" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.5"/>
+          <circle cx="935" cy="120" r="10" fill="#34D399" fill-opacity="0.18">
+            <animate attributeName="r" values="8;13;8" dur="3.10s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="935" cy="120" r="4.8" fill="#34D399" stroke="#0F172A" stroke-width="1.5"/>
+          <text x="935" y="72" text-anchor="middle" fill="#34D399" font-size="13" font-weight="800" font-family="ui-monospace,Consolas,monospace">2025</text>
+          <text x="935" y="90" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">o3 / R1 / GRPO</text>
+        </g>
+        <g>
+          <line x1="1095" y1="120" x2="1095" y2="142" stroke="#FBBF24" stroke-opacity="0.55" stroke-width="1.5"/>
+          <circle cx="1095" cy="120" r="10" fill="#FBBF24" fill-opacity="0.18">
+            <animate attributeName="r" values="8;13;8" dur="3.55s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="1095" cy="120" r="4.8" fill="#FBBF24" stroke="#0F172A" stroke-width="1.5"/>
+          <text x="1095" y="156" text-anchor="middle" fill="#FBBF24" font-size="13" font-weight="800" font-family="ui-monospace,Consolas,monospace">2026</text>
+          <text x="1095" y="174" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-weight="600" font-family="system-ui,-apple-system,Segoe UI,Roboto,sans-serif">Ajan &amp; AAIF</text>
+        </g>
+    <rect x="0.75" y="0.75" width="1198.5" height="204.5" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+  </g>
+</svg>
